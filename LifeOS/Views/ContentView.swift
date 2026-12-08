@@ -8,6 +8,8 @@ struct ContentView: View {
     @Query(sort: \Entry.startDate) private var entries: [Entry]
 
     @StateObject private var entryStore = EntryStore()
+    @ObservedObject private var nefarith = NefarithSyncCenter.shared
+    @State private var nefarithCatchUp: Task<Void, Never>?
     @State private var showingCreateSheet = false
     @State private var selectedTab = 0
     @State private var appLock = AppLockManager()
@@ -94,6 +96,11 @@ struct ContentView: View {
         .fullScreenCover(isPresented: lockPresentation) {
             AppLockScreen(appLock: appLock)
         }
+        .sheet(isPresented: nefarithReviewPresented) {
+            NefarithChangesView(receipts: nefarith.review) {
+                nefarith.dismissReview()
+            }
+        }
         .onChange(of: scenePhase) { _, newPhase in
             switch newPhase {
             case .active:
@@ -103,6 +110,7 @@ struct ContentView: View {
                 // the owner authenticates.
                 guard !appLock.isLocked else { return }
                 refreshNotifications()
+                catchUpNefarith()
             case .background:
                 // Only on `.background`. `.inactive` also fires for the Face ID sheet,
                 // Control Center, and the app switcher, which would re-lock mid-unlock.
@@ -116,13 +124,33 @@ struct ContentView: View {
             // Catch up on the work that was deferred while the lock screen was up.
             guard !locked else { return }
             refreshNotifications()
+            catchUpNefarith()
         }
         .task {
             LifeOSDataMigration.runLaunchMigrations(modelContext: modelContext, entryStore: entryStore)
             scheduleBackups()
             guard !appLock.isLocked else { return }
             refreshNotifications()
+            catchUpNefarith()
         }
+    }
+
+    /// Apply pending intents after the first frame, once. The snapshot is written
+    /// after that, not before, so opening the app is not stuck on two folder writes.
+    private func catchUpNefarith() {
+        nefarithCatchUp?.cancel()
+        nefarithCatchUp = Task { @MainActor in
+            await Task.yield()
+            guard !Task.isCancelled, !appLock.isLocked else { return }
+            NefarithSync.catchUp(modelContext: modelContext, entryStore: entryStore)
+        }
+    }
+
+    private var nefarithReviewPresented: Binding<Bool> {
+        Binding(
+            get: { !nefarith.review.isEmpty && !appLock.isLocked },
+            set: { if !$0 { nefarith.dismissReview() } }
+        )
     }
 
     /// Weekly + archive slot check, plus the next background wake-up request.

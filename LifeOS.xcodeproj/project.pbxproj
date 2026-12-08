@@ -56,6 +56,7 @@
 		7FFD87FF676BD7A54EEBCA90 /* RecurrenceRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B928773E39C1A38AE8588 /* RecurrenceRule.swift */; };
 		821570C425015FD462CB472D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35DAE3032AE0E83EE7877E79 /* ContentView.swift */; };
 		82802E6EB3588F69419480E4 /* AutomaticBackupTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E3613C906AABC1C085C3757 /* AutomaticBackupTests.swift */; };
+		87878985FA6202BA0AFFEA73 /* NefarithSyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7AB437B270108B64C782E7 /* NefarithSyncTests.swift */; };
 		8840D2B1E2F49EC1CB12557D /* ScaleAndIntegrityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281ECD875452C0AB3D3D95EA /* ScaleAndIntegrityTests.swift */; };
 		89584E514979FD8E2742298F /* ExpenseShareFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5762CE7CED3C53EC630A837D /* ExpenseShareFormatter.swift */; };
 		895C5BFCA99B242F6D9BCEB4 /* EventWindowPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89740ED9C3972F8EE120897D /* EventWindowPolicy.swift */; };
@@ -74,6 +75,7 @@
 		AA75135F11EDF3293A290BAA /* NotificationPlannerLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F53165DB57257DDAFBE960DC /* NotificationPlannerLogicTests.swift */; };
 		AE84670EA551FDDF73976045 /* RecurrenceEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28F766EF19BF9EED6C4898BC /* RecurrenceEngineTests.swift */; };
 		AF8F74B3EE6E7EAA5E23AD09 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE9886A546B818C51CF32A74 /* SettingsView.swift */; };
+		B072EF26B47A20999D1AF6C4 /* NefarithSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD287AAB275D9A5B5F804A5C /* NefarithSync.swift */; };
 		B0DF2EADB78712CD52E1A6CA /* EntryCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 058EF6D364266DBE592F6B37 /* EntryCategory.swift */; };
 		B584E0AF657C543A08E21CA2 /* CalendarRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 190E11EDAA6404EE8FA89ED0 /* CalendarRootView.swift */; };
 		B5973E7963FB76712D39D9D3 /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A82A890B38CAEC50446231 /* DateFormatting.swift */; };
@@ -85,6 +87,7 @@
 		CE7653D24A77927FFC91E13E /* PityBannerEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82504A0829E81C56560BAE68 /* PityBannerEditorView.swift */; };
 		CF4D87046969E476CC008DE5 /* TodayInboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11A96F8DDBD0A30705FF2B4 /* TodayInboxView.swift */; };
 		D224721F6AA8AE076501A027 /* RecapExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5A21B9B225AAACBE2FC5E37 /* RecapExportView.swift */; };
+		D4A428F6285E3FDD23B28B00 /* NefarithIntentApplier.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADC63FB0F95A402A385B3C0E /* NefarithIntentApplier.swift */; };
 		D65C6735B3676CD30D0A42CB /* NotificationRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD11AB3DAD814570410AB48D /* NotificationRule.swift */; };
 		DC5F8B62A13C676C3F00017F /* OngoingEventRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB2D83A3269E0D617FF87933 /* OngoingEventRowView.swift */; };
 		DCBA4449F26562E0D2B72A42 /* Entry.swift in Sources */ = {isa = PBXBuildFile; fileRef = A270817C108490A6FFB5D04A /* Entry.swift */; };
@@ -93,6 +96,8 @@
 		E55E853D78110C75393F30E8 /* NotificationRuleFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88CF326F1D71A8DB9F35265A /* NotificationRuleFormView.swift */; };
 		EC58E9AA4A73AF6F4DFA1350 /* ExpenseShareFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 573B072A2572FA987B2BA86F /* ExpenseShareFormatterTests.swift */; };
 		F1C547C701562602B877358D /* TimelineImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915C6DB90E2BA3730000220D /* TimelineImportService.swift */; };
+		F2ECC8203A74C59BFF252283 /* NefarithSyncSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E49CFF56F46B5C65E6DC0314 /* NefarithSyncSettingsView.swift */; };
+		F3101681073039D6FD4E0095 /* NefarithChangeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CAA1BD5EB2BC65A09CCF586 /* NefarithChangeCard.swift */; };
 		F78D56F1C1E8EB5DE3569CAE /* AutoBackupScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939B7018A45E7ED0AC2627B0 /* AutoBackupScheduler.swift */; };
 		F9869828105D1DCBB7888ABB /* AppLockManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5445F00FB75FFCFC673613 /* AppLockManager.swift */; };
 		FCBE197C6C90649325E85B3A /* PityRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77EDF1FD506345FC79E24824 /* PityRulesTests.swift */; };
@@ -131,6 +136,7 @@
 		190E11EDAA6404EE8FA89ED0 /* CalendarRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarRootView.swift; sourceTree = "<group>"; };
 		198B21C6931B81F90FDAC581 /* CalendarOccurrenceSwipeRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarOccurrenceSwipeRow.swift; sourceTree = "<group>"; };
 		1B0D09A2C324DDD8331EA19D /* LifeOSDataMigration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeOSDataMigration.swift; sourceTree = "<group>"; };
+		1CAA1BD5EB2BC65A09CCF586 /* NefarithChangeCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NefarithChangeCard.swift; sourceTree = "<group>"; };
 		1F8F4319605D673AA3736CF9 /* EntryLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryLibraryView.swift; sourceTree = "<group>"; };
 		281ECD875452C0AB3D3D95EA /* ScaleAndIntegrityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleAndIntegrityTests.swift; sourceTree = "<group>"; };
 		28F766EF19BF9EED6C4898BC /* RecurrenceEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecurrenceEngineTests.swift; sourceTree = "<group>"; };
@@ -173,6 +179,7 @@
 		88CF326F1D71A8DB9F35265A /* NotificationRuleFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationRuleFormView.swift; sourceTree = "<group>"; };
 		89740ED9C3972F8EE120897D /* EventWindowPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventWindowPolicy.swift; sourceTree = "<group>"; };
 		8B41F187BAFD79954082EDBD /* LifeOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeOSApp.swift; sourceTree = "<group>"; };
+		8C7AB437B270108B64C782E7 /* NefarithSyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NefarithSyncTests.swift; sourceTree = "<group>"; };
 		8D0D8D8EAC4881BDDE8AA0BD /* RecurrenceEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecurrenceEngine.swift; sourceTree = "<group>"; };
 		915C6DB90E2BA3730000220D /* TimelineImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineImportService.swift; sourceTree = "<group>"; };
 		9203422281A0C49F000459F6 /* EntryTemplates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryTemplates.swift; sourceTree = "<group>"; };
@@ -188,6 +195,8 @@
 		ABE6533C1D257E318A527342 /* LifeOSSharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeOSSharedStore.swift; sourceTree = "<group>"; };
 		AC5445F00FB75FFCFC673613 /* AppLockManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLockManager.swift; sourceTree = "<group>"; };
 		ACD7716889526753148DEAC7 /* CalendarFilterState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarFilterState.swift; sourceTree = "<group>"; };
+		AD287AAB275D9A5B5F804A5C /* NefarithSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NefarithSync.swift; sourceTree = "<group>"; };
+		ADC63FB0F95A402A385B3C0E /* NefarithIntentApplier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NefarithIntentApplier.swift; sourceTree = "<group>"; };
 		B699ECB2C7C6CA70EC1985A8 /* YearCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YearCalendarView.swift; sourceTree = "<group>"; };
 		B97297AD78FF5ADABAE2C37D /* EntryDeleteModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryDeleteModifier.swift; sourceTree = "<group>"; };
 		C11A96F8DDBD0A30705FF2B4 /* TodayInboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayInboxView.swift; sourceTree = "<group>"; };
@@ -204,7 +213,8 @@
 		E1B3E8AB7EC3239AF3C4BB57 /* GameServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameServer.swift; sourceTree = "<group>"; };
 		E1C52396911BE8747452C841 /* OngoingEventsTeaserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OngoingEventsTeaserView.swift; sourceTree = "<group>"; };
 		E3402EB60CFAF48D17C63308 /* PityTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PityTracker.swift; sourceTree = "<group>"; };
-		E865D330E9C7C91599A676D7 /* LifeOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LifeOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E49CFF56F46B5C65E6DC0314 /* NefarithSyncSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NefarithSyncSettingsView.swift; sourceTree = "<group>"; };
+		E865D330E9C7C91599A676D7 /* LifeOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LifeOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EFABDE036EFB7C1C882E3262 /* NotificationPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPlanner.swift; sourceTree = "<group>"; };
 		F53165DB57257DDAFBE960DC /* NotificationPlannerLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPlannerLogicTests.swift; sourceTree = "<group>"; };
 		FD11AB3DAD814570410AB48D /* NotificationRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationRule.swift; sourceTree = "<group>"; };
@@ -218,6 +228,7 @@
 				023BE5E069F26FCBD6DC57F2 /* AutomaticBackupSettingsView.swift */,
 				1F8F4319605D673AA3736CF9 /* EntryLibraryView.swift */,
 				5780184484E563F48426715B /* EntryTemplatesView.swift */,
+				E49CFF56F46B5C65E6DC0314 /* NefarithSyncSettingsView.swift */,
 				DE9886A546B818C51CF32A74 /* SettingsView.swift */,
 				A3D18062952ECA6578D40D71 /* TimelineImportView.swift */,
 			);
@@ -260,6 +271,7 @@
 				73EB0B26DD9A342BE1E3BDE7 /* EntryCapabilityTests.swift */,
 				4D27192A47CF407A16CBF1F9 /* EventWindowPolicyTests.swift */,
 				573B072A2572FA987B2BA86F /* ExpenseShareFormatterTests.swift */,
+				8C7AB437B270108B64C782E7 /* NefarithSyncTests.swift */,
 				F53165DB57257DDAFBE960DC /* NotificationPlannerLogicTests.swift */,
 				77EDF1FD506345FC79E24824 /* PityRulesTests.swift */,
 				7A4E97E83DA782ADB8C62777 /* RecapExporterTests.swift */,
@@ -288,6 +300,14 @@
 				A6A2AF638A2E362709559D07 /* LifeOSUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		78B6903B4A76351B6F12A28F /* Nefarith */ = {
+			isa = PBXGroup;
+			children = (
+				1CAA1BD5EB2BC65A09CCF586 /* NefarithChangeCard.swift */,
+			);
+			path = Nefarith;
 			sourceTree = "<group>";
 		};
 		808D535FE5BB83484B242490 /* docs */ = {
@@ -341,6 +361,8 @@
 				E1B3E8AB7EC3239AF3C4BB57 /* GameServer.swift */,
 				1B0D09A2C324DDD8331EA19D /* LifeOSDataMigration.swift */,
 				51216926CD8B2FE7DA6B2700 /* LifeOSNotificationDelegate.swift */,
+				ADC63FB0F95A402A385B3C0E /* NefarithIntentApplier.swift */,
+				AD287AAB275D9A5B5F804A5C /* NefarithSync.swift */,
 				EFABDE036EFB7C1C882E3262 /* NotificationPlanner.swift */,
 				C99743B5E45EF33B8C86A73C /* PityCatalog.swift */,
 				033148D5E32473FC5708FFD5 /* RecapExporter.swift */,
@@ -390,6 +412,7 @@
 				EAF8CE4B2EF350786BC34772 /* Calendar */,
 				EC1921B2AA89ABCE4E3133A3 /* Entry */,
 				84ABD581B99A9AD7B5BE4531 /* Export */,
+				78B6903B4A76351B6F12A28F /* Nefarith */,
 				C3A8215144B3265F1A2E57D5 /* Notifications */,
 				59FEDB01724F5D0B9B78FE58 /* Ongoing */,
 				27F6E3F5D386211898023A6D /* Pity */,
@@ -522,7 +545,6 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					AD5DB9344CDCD6867ABB9D4E = {
-						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
 					};
 					F416C705B05A08F9488EEA6E = {
@@ -582,6 +604,7 @@
 				74B07FC02CD6CF9EB41EE6A4 /* EntryCapabilityTests.swift in Sources */,
 				E3F0082B1792EAD90F270845 /* EventWindowPolicyTests.swift in Sources */,
 				EC58E9AA4A73AF6F4DFA1350 /* ExpenseShareFormatterTests.swift in Sources */,
+				87878985FA6202BA0AFFEA73 /* NefarithSyncTests.swift in Sources */,
 				AA75135F11EDF3293A290BAA /* NotificationPlannerLogicTests.swift in Sources */,
 				FCBE197C6C90649325E85B3A /* PityRulesTests.swift in Sources */,
 				A7354B113F116422480DC16C /* RecapExporterTests.swift in Sources */,
@@ -639,6 +662,10 @@
 				9C4F9719FB552C7B276A2AB5 /* LocationEntry.swift in Sources */,
 				E136B361A65C070EF2F7D46B /* LocationMapPreview.swift in Sources */,
 				5F65E79A8BBF60EA768BF2F9 /* MonthCalendarView.swift in Sources */,
+				F3101681073039D6FD4E0095 /* NefarithChangeCard.swift in Sources */,
+				D4A428F6285E3FDD23B28B00 /* NefarithIntentApplier.swift in Sources */,
+				B072EF26B47A20999D1AF6C4 /* NefarithSync.swift in Sources */,
+				F2ECC8203A74C59BFF252283 /* NefarithSyncSettingsView.swift in Sources */,
 				0D5A4B098FE6D1E29886B603 /* NotificationPlanner.swift in Sources */,
 				1161FEA66E88F1D1158037B8 /* NotificationPreset.swift in Sources */,
 				D65C6735B3676CD30D0A42CB /* NotificationRule.swift in Sources */,
@@ -696,8 +723,8 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 5;
-				DEVELOPMENT_TEAM = "";
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = DFNJK22KYY;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = LifeOS/Info.plist;
@@ -710,7 +737,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.5;
+				MARKETING_VERSION = 1.0.6;
 				PRODUCT_BUNDLE_IDENTIFIER = com.surajmenon.lifeos;
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -898,8 +925,8 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 5;
-				DEVELOPMENT_TEAM = "";
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = DFNJK22KYY;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = LifeOS/Info.plist;
@@ -912,7 +939,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.5;
+				MARKETING_VERSION = 1.0.6;
 				PRODUCT_BUNDLE_IDENTIFIER = com.surajmenon.lifeos;
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;

@@ -301,6 +301,7 @@ struct NotificationRuleFormView: View {
 
         if entry.modelContext != nil {
             try? modelContext.save()
+            NefarithSync.scheduleExport(modelContext: modelContext)
             Task {
                 await NotificationPlanner.refreshPendingNotifications(entries: entries, force: true)
             }

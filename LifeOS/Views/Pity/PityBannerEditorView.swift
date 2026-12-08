@@ -148,6 +148,7 @@ struct PityBannerEditorView: View {
         }
 
         try? modelContext.save()
+        NefarithSync.scheduleExport(modelContext: modelContext)
         dismiss()
     }
 }

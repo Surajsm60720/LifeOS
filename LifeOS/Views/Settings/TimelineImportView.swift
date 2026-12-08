@@ -263,6 +263,7 @@ struct TimelineImportView: View {
             statusMessage = parts.isEmpty ? "Nothing to import." : parts.joined(separator: ", ") + "."
             errorMessage = nil
             self.plan = nil
+            NefarithSync.scheduleExport(modelContext: modelContext)
         } catch {
             errorMessage = error.localizedDescription
         }
@@ -274,6 +275,7 @@ struct TimelineImportView: View {
             let count = try TimelineImportService.removeImport(source: group.source, modelContext: modelContext)
             statusMessage = "Removed \(count) imported entr\(count == 1 ? "y" : "ies")."
             errorMessage = nil
+            NefarithSync.scheduleExport(modelContext: modelContext)
         } catch {
             errorMessage = error.localizedDescription
         }

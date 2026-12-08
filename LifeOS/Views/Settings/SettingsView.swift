@@ -56,6 +56,7 @@ struct SettingsView: View {
     @State private var showingLibrary = false
     @State private var showingPityCounters = false
     @State private var showingTimelineImport = false
+    @State private var showingNefarith = false
     @State private var confirmClearAll = false
     @State private var todayCompletableCount = 0
     @StateObject private var entryStore = EntryStore()
@@ -167,6 +168,18 @@ struct SettingsView: View {
 
             Section {
                 Button {
+                    showingNefarith = true
+                } label: {
+                    Label("Nefarith", systemImage: "link")
+                }
+            } header: {
+                Text("Companion")
+            } footer: {
+                Text("Shares a folder with Nefarith. LifeOS writes a snapshot there. The companion never opens this app’s database.")
+            }
+
+            Section {
+                Button {
                     showingExport = true
                 } label: {
                     Label("Generate Recap", systemImage: "square.and.arrow.up")
@@ -255,6 +268,9 @@ struct SettingsView: View {
         }
         .sheet(isPresented: $showingTimelineImport) {
             TimelineImportView()
+        }
+        .sheet(isPresented: $showingNefarith) {
+            NefarithSyncSettingsView()
         }
         .confirmationDialog(
             "Delete all LifeOS data?",

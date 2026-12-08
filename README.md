@@ -1,10 +1,12 @@
 # LifeOS
 
-**Version 1.0.5** · Released October 29, 2026
+**Version 1.0.6** · Released December 8, 2026
 
 A personal, calendar-centric iOS app for tracking day-to-day life, game events, and entertainment progress — locally, without accounts or third-party sync.
 
 LifeOS unifies IRL plans, gacha-game cadence (dailies, banners, patches), and reading/watching logs into one entry model with recurrence, completion tracking, customizable local notifications, hangout expense ledgers, multi-stop locations with a map picker, Markdown recap export, weekly automatic backups plus monthly/yearly archive exports to a folder outside the app, optional Face ID app lock, an **Ongoing Events** tab for multi-day windows and the current weekly or monthly cycle (this occurrence through the next), and **Game Timeline import** that fills a whole version's events, banners, and endgame windows from one LLM-built JSON file.
+
+> **v1.0.6** adds **Nefarith sync** — Settings › Nefarith writes `snapshot.json` into a folder you pick (usually iCloud Drive/LifeOS). The companion reads that file and can ask LifeOS to add or edit an event. LifeOS checks the request, then shows an in-app card. The SwiftData store never leaves the phone.
 
 > **v1.0.5** adds **Game Timeline** — share a prompt with Claude, ChatGPT, or Gemini alongside the livestream timeline image, save its JSON reply, and import it in Settings. Events land in Ongoing with start/end dates and durations automatically; re-importing a corrected file updates its rows without touching your edits. Everything stays on-device: no AI APIs, no scraping.
 
@@ -89,6 +91,21 @@ open LifeOS.xcodeproj
 4. Run (**⌘R**).
 
 Allow notification permission when prompted if you plan to use reminders.
+
+---
+
+## What's new in v1.0.6
+
+### Nefarith sync
+
+- **Settings › Nefarith** turns on a folder share, usually `iCloud Drive/LifeOS`
+- LifeOS writes `snapshot.json` (events, ongoing windows, pity, active reminders) and refreshes it after saves
+- The companion drops one file in `intents/pending/`. The next time LifeOS opens, it checks that file, applies or rejects it, and shows an in-app card with the exact change
+- Sync off writes nothing. There is no network server and no access to the SwiftData store
+
+### Notes
+
+- Marketing version is **1.0.6** (`CURRENT_PROJECT_VERSION` 6)
 
 ---
 

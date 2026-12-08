@@ -113,18 +113,21 @@ struct PityCountersView: View {
         undoByID[tracker.id] = tracker.snapshot
         tracker.apply(next)
         try? modelContext.save()
+        NefarithSync.scheduleExport(modelContext: modelContext)
     }
 
     private func undo(_ tracker: PityTracker) {
         guard let previous = undoByID.removeValue(forKey: tracker.id) else { return }
         tracker.apply(previous)
         try? modelContext.save()
+        NefarithSync.scheduleExport(modelContext: modelContext)
     }
 
     private func delete(_ tracker: PityTracker) {
         undoByID[tracker.id] = nil
         modelContext.delete(tracker)
         try? modelContext.save()
+        NefarithSync.scheduleExport(modelContext: modelContext)
     }
 
     private func move(_ tracker: PityTracker, in ordered: [PityTracker], by offset: Int) {
@@ -137,5 +140,6 @@ struct PityCountersView: View {
         tracker.updatedAt = .now
         ordered[target].updatedAt = .now
         try? modelContext.save()
+        NefarithSync.scheduleExport(modelContext: modelContext)
     }
 }

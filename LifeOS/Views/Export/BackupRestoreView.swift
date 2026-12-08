@@ -166,6 +166,7 @@ struct BackupRestoreView: View {
                 entryStore: entryStore
             )
             refreshNotifications()
+            NefarithSync.scheduleExport(modelContext: modelContext)
             statusMessage = "Replace complete. \(summary.descriptionText)"
             errorMessage = nil
             pendingDocument = nil
@@ -179,6 +180,7 @@ struct BackupRestoreView: View {
         do {
             let summary = try BackupService.merge(document: document, modelContext: modelContext)
             refreshNotifications()
+            NefarithSync.scheduleExport(modelContext: modelContext)
             statusMessage = "Merge complete. \(summary.descriptionText)"
             errorMessage = nil
             pendingDocument = nil

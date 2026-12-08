@@ -12,8 +12,9 @@ final class EntryStore: ObservableObject {
     /// relationship without changing array identity.
     @Published private(set) var dataVersion = 0
 
-    private func markChanged() {
+    private func markChanged(modelContext: ModelContext) {
         dataVersion &+= 1
+        NefarithSync.scheduleExport(modelContext: modelContext)
     }
 
     func occurrences(for entries: [Entry], in interval: DateInterval, calendar: Calendar = .current) -> [CalendarEntryOccurrence] {
@@ -35,7 +36,7 @@ final class EntryStore: ObservableObject {
             modelContext.insert(completion)
         }
 
-        markChanged()
+        markChanged(modelContext: modelContext)
 
         let entryID = entry.id
         let completed = entry.isCompleted(on: date, calendar: calendar)
@@ -54,7 +55,7 @@ final class EntryStore: ObservableObject {
         Task { await NotificationPlanner.shared.cancelAll(entryID: entryID) }
         modelContext.delete(entry)
         try? modelContext.save()
-        markChanged()
+        markChanged(modelContext: modelContext)
     }
 
     func deleteAll(modelContext: ModelContext) {
@@ -69,7 +70,7 @@ final class EntryStore: ObservableObject {
             modelContext.delete(tracker)
         }
         try? modelContext.save()
-        markChanged()
+        markChanged(modelContext: modelContext)
     }
 
     func save(entry: Entry, modelContext: ModelContext, allEntries: [Entry]) {
@@ -77,7 +78,7 @@ final class EntryStore: ObservableObject {
             modelContext.insert(entry)
         }
         let entries = allEntries.contains(where: { $0.id == entry.id }) ? allEntries : allEntries + [entry]
-        markChanged()
+        markChanged(modelContext: modelContext)
         Task {
             await NotificationPlanner.refreshPendingNotifications(entries: entries, force: true)
         }
@@ -93,7 +94,7 @@ final class EntryStore: ObservableObject {
             entry.progress?.currentUnit += 1
         }
         try? modelContext.save()
-        markChanged()
+        markChanged(modelContext: modelContext)
     }
 
     func duplicate(entry: Entry, modelContext: ModelContext) -> Entry {
@@ -166,6 +167,7 @@ final class EntryStore: ObservableObject {
         }
 
         try? modelContext.save()
+        markChanged(modelContext: modelContext)
         return copy
     }
 

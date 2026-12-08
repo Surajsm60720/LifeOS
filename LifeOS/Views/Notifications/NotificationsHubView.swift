@@ -195,6 +195,7 @@ struct NotificationsHubView: View {
     private func toggleActive(_ rule: NotificationRule) {
         rule.isActive.toggle()
         try? modelContext.save()
+        NefarithSync.scheduleExport(modelContext: modelContext)
         Task { await refreshStatus() }
     }
 
@@ -202,6 +203,7 @@ struct NotificationsHubView: View {
         entry.notificationRules.removeAll { $0.persistentModelID == rule.persistentModelID }
         modelContext.delete(rule)
         try? modelContext.save()
+        NefarithSync.scheduleExport(modelContext: modelContext)
         Task { await refreshStatus() }
     }
 
